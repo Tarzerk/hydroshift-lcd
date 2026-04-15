@@ -1,0 +1,4 @@
+# Install to /etc/udev/rules.d/60-hydroshift-lcd.rules
+# Then: sudo udevadm control --reload && sudo udevadm trigger
+SUBSYSTEM=="usb", ATTRS{idVendor}=="0416", ATTRS{idProduct}=="7398", MODE="0660", TAG+="uaccess"
+KERNEL=="hidraw*", ATTRS{idVendor}=="0416", ATTRS{idProduct}=="7398", MODE="0660", TAG+="uaccess"
